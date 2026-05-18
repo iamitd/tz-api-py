@@ -41,20 +41,6 @@ API:
 docker compose down
 ```
 
-## Локальный запуск только PostgreSQL
-
-```powershell
-docker compose up -d db
-```
-
-Подключение к базе:
-
-- host: `localhost`
-- port: `5432`
-- database: `org_structure`
-- user: `postgres`
-- password: `postgres`
-
 ## Подключение к PostgreSQL
 
 Подключение к PostgreSQL:
